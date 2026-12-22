@@ -1,7 +1,7 @@
 github.com/andybalholm/brotli v1.3.0 h1:IdkhjSe/+34U+fP7FSR2Q6Poj1hnHUa2GoWmzXJd6qY=
 github.com/andybalholm/brotli v1.3.0/go.mod h1:rzTDkvFWvIrjDXZHkuS16NPggd91W3kUSvPlQ1pLaKY=
-github.com/bsv-blockchain/go-sdk v1.7.13 h1:J63RvASmbc3Qw18VcWPUrcXS7EaekQlNNyE6f+ji0aY=
-github.com/bsv-blockchain/go-sdk v1.7.13/go.mod h1:9PMKJbcFWzVvA0yYXMubePuqEIwCozCjAPYTxqHCDoQ=
+github.com/bsv-blockchain/go-sdk v1.7.14 h1:i6h4ckkwOH4Oeli/ss7P1iLJnME2cNUjq9lzsU+PeJo=
+github.com/bsv-blockchain/go-sdk v1.7.14/go.mod h1:9PMKJbcFWzVvA0yYXMubePuqEIwCozCjAPYTxqHCDoQ=
 github.com/davecgh/go-spew v1.1.1 h1:vj9j/u1bqnvCEfJOwUhtlOARqs3+rkHYY13jYWTU97c=
 github.com/davecgh/go-spew v1.1.1/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/dunglas/httpsfv v1.1.2 h1:432E+FKy2DLMbVcZeAnOuM7nhyJ4vTiH7b9iXJ/Dkmc=
